@@ -1,2 +1,1 @@
-# niko-motors
-NIKO MOTORS — independent automotive market explorer
+Independent informational portfolio project. Initial snapshots from public Auto.ge and WorldAuto listing pages; official Auto.ge RSS feed is separate. Direct links to original listings. Images referenced from listing hosts, no seller contact data stored. Prices in USD, not guaranteed current. No transactions. Original CSS animated concept car.

@@ -1,0 +1,96 @@
+{
+  "checked_at": "2026-12-08T15:50:21+00:00",
+  "listings": [
+    {
+      "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
+      "year": "2021",
+      "city": "Tbilisi",
+      "mileage": "124800 km",
+      "customs": "Before Customs",
+      "price": 28900,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/mercedes-benz/gle-class/gle-450g/mercedes-benz-gle-class-gle-450-1986860.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986860/mercedes-benz-gle-class-gle-1350000681.webp",
+      "feed": true,
+      "posted": "Mon, 07 Dec 2026 14:55:07 +0400"
+    },
+    {
+      "title": "Nissan, Quest",
+      "year": "2016",
+      "city": "Tbilisi",
+      "mileage": "157149 km",
+      "customs": "Customs Passed",
+      "price": 9500,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/nissan/quest/nissan-quest-1939573.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/11-2026/ad1939573/nissan-quest-560635212.webp",
+      "feed": true,
+      "posted": "Wed, 11 Nov 2026 15:38:03 +0400"
+    },
+    {
+      "title": "Toyota, Camry",
+      "year": "2026",
+      "city": "Batumi",
+      "mileage": "1100 km",
+      "customs": "Customs Passed",
+      "price": 38900,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/toyota/camry/toyota-camry-1981005.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/11-2026/ad1981005/toyota-camry-1427758202.webp",
+      "feed": true,
+      "posted": "Tue, 08 Dec 2026 18:11:37 +0400"
+    },
+    {
+      "title": "BMW, 3 Series, 330",
+      "year": "2021",
+      "city": "Tbilisi",
+      "mileage": "160000 km",
+      "customs": "Customs Passed",
+      "price": 17700,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/bmw/3-series/330/bmw-3-series-330-1987547.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1987547/bmw-3-series-896853623.webp",
+      "feed": true,
+      "posted": "Tue, 08 Dec 2026 16:18:13 +0400"
+    },
+    {
+      "title": "Audi, RS series",
+      "year": "2022",
+      "city": "Tbilisi",
+      "mileage": "24450 km",
+      "customs": "Before Customs",
+      "price": 41300,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/audi/rs-series/audi-rs-series-1987538.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1987538/audi-rs-series-335115756.webp",
+      "feed": true,
+      "posted": "Tue, 08 Dec 2026 17:48:21 +0400"
+    },
+    {
+      "title": "Mercedes-Benz, S-Class, S 350",
+      "year": "2024",
+      "city": "Tbilisi",
+      "mileage": "25000 km",
+      "customs": "Customs Passed",
+      "price": 90000,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/mercedes-benz/s-class/s-350s/mercedes-benz-s-class-s-350-1605678.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/05-2026/ad1605678/mercedes-benz-s-class-s-1902683991.webp",
+      "feed": true,
+      "posted": "Thu, 14 May 2026 13:26:58 +0400"
+    },
+    {
+      "title": "Honda, Edix",
+      "year": "2007",
+      "city": "Tbilisi",
+      "mileage": "198000 km",
+      "customs": "Customs Passed",
+      "price": 3200,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/honda/edix/honda-edix-1986968.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986968/honda-edix-474622013.webp",
+      "feed": true,
+      "posted": "Mon, 07 Dec 2026 19:52:11 +0400"
+    }
+  ]
+}
