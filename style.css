@@ -24,3 +24,26 @@ body:has(.hero){background:radial-gradient(ellipse at 85% 18%,#19443e80,transpar
 .hero-frame,.scene-label,.motion{z-index:6}
 @keyframes spin-photo{to{transform:rotate(-360deg)}}@keyframes drive-travel{0%,100%{transform:translateX(-6%)}50%{transform:translateX(6%)}}@keyframes suspension{to{transform:translateY(-1.5px)}}@keyframes city-scroll{to{background-position:256px 0,256px 0}}@keyframes road-scroll{to{background-position:0 0,240px 0,0 0}}
 @media(max-width:540px){.real-drive{top:45%;width:94%;left:3%}.hero .scene .sun{width:140px;height:140px}.hero .scene .drive-road{height:35%}}@media(prefers-reduced-motion:reduce){.real-drive,.real-wheel,.car-cutout,.drive-skyline,.drive-light,.drive-road{animation:none!important}}
+
+/* Aventador: continuous forward drive, photo-derived wheels, layered night motorway */
+.hero .scene.aventador-scene{isolation:isolate;background:#09111c;overflow:hidden;border:1px solid #4a515d;box-shadow:0 22px 80px #0009}
+.aventador-scene:after{z-index:5;pointer-events:none;background:linear-gradient(0deg,#080d18f5,transparent 25%,transparent 82%,#0a101d8c)}
+.av-sky{position:absolute;inset:0;background:radial-gradient(ellipse at 75% 35%,#a95d3940,transparent 45%),linear-gradient(#0a1122,#203148 63%,#a06b5150 64%,#101923 65%)}
+.av-mountains{position:absolute;left:-15%;right:-15%;top:20%;height:45%;background:linear-gradient(155deg,transparent 51%,#162232 52%) 0 0/220px 100%,linear-gradient(205deg,transparent 51%,#162232 52%) 0 0/220px 100%;opacity:.8;animation:av-bg 28s linear infinite}
+.av-city{position:absolute;left:-15%;right:-15%;bottom:34%;height:23%;background:repeating-linear-gradient(90deg,#101d2b 0 32px,#182636 32px 49px,transparent 49px 57px,#101b2a 57px 80px,transparent 80px 91px);clip-path:polygon(0 40%,8% 40%,8% 15%,16% 15%,16% 60%,25% 60%,25% 20%,31% 20%,31% 48%,40% 48%,40% 0,46% 0,46% 55%,55% 55%,55% 25%,63% 25%,63% 50%,70% 50%,70% 12%,80% 12%,80% 35%,89% 35%,89% 5%,96% 5%,96% 30%,100% 30%,100% 100%,0 100%);animation:av-bg 11s linear infinite}
+.av-horizon{position:absolute;left:0;right:0;bottom:33%;height:1px;background:#e0a27b75;box-shadow:0 0 18px #f4b18360}
+.av-asphalt{position:absolute;left:0;right:0;bottom:0;height:33%;background:linear-gradient(#23303c,#141b27 70%,#0b1019);border-top:3px solid #9ba4ad50}
+.av-lanes{position:absolute;left:-20%;right:-20%;bottom:14%;height:5px;transform:skewX(-20deg);background:repeating-linear-gradient(90deg,transparent 0 70px,#cad5dfb5 70px 165px,transparent 165px 245px);animation:av-road .7s linear infinite}
+.av-car{position:absolute;top:46%;left:3%;width:94%;z-index:4;animation:av-drive 9s linear infinite;filter:drop-shadow(0 10px 6px #000a)}
+.av-suspension{position:relative;aspect-ratio:1099/363;animation:av-suspension .45s ease-in-out infinite alternate}
+.av-body{position:absolute;width:100%;height:100%;inset:0;object-fit:fill}
+.aventador-rim{position:absolute;object-fit:fill;transform-origin:50% 50%;animation:av-spin .40s linear infinite}
+.av-light{position:absolute;top:64%;right:1%;width:7%;height:2%;background:#fff5de;box-shadow:12px 0 20px 2px #fff3bd;opacity:.65;border-radius:50%}
+.aventador-scene .hero-frame,.aventador-scene .scene-label,.aventador-scene .motion{z-index:7}
+@keyframes av-spin{to{transform:rotate(360deg)}}
+@keyframes av-road{to{background-position:-245px 0}}
+@keyframes av-bg{to{background-position:-440px 0}}
+@keyframes av-suspension{to{transform:translateY(-1px)}}
+@keyframes av-drive{0%{transform:translateX(-112%)}16%{transform:translateX(-10%)}75%{transform:translateX(9%)}100%{transform:translateX(116%)}}
+@media(max-width:540px){.av-car{top:47%;width:94%;left:3%}.av-lanes{height:3px}}
+@media(prefers-reduced-motion:reduce){.av-car,.av-suspension,.aventador-rim,.av-lanes,.av-city,.av-mountains{animation:none!important}.av-car{transform:none}}
