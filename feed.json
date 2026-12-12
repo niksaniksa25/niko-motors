@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T12:02:29+00:00",
+  "checked_at": "2026-12-12T05:53:39+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -13,19 +13,6 @@
       "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986860/mercedes-benz-gle-class-gle-1350000681.webp",
       "feed": true,
       "posted": "Mon, 07 Dec 2026 14:55:07 +0400"
-    },
-    {
-      "title": "Nissan, Quest",
-      "year": "2016",
-      "city": "Tbilisi",
-      "mileage": "157149 km",
-      "customs": "Customs Passed",
-      "price": 9500,
-      "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/nissan/quest/nissan-quest-1939573.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/11-2026/ad1939573/nissan-quest-560635212.webp",
-      "feed": true,
-      "posted": "Wed, 11 Nov 2026 15:38:03 +0400"
     },
     {
       "title": "Toyota, Camry",
