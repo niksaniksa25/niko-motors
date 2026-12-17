@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T13:03:26+00:00",
+  "checked_at": "2026-12-17T18:26:30+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -13,6 +13,19 @@
       "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986860/mercedes-benz-gle-class-gle-1350000681.webp",
       "feed": true,
       "posted": "Mon, 07 Dec 2026 14:55:07 +0400"
+    },
+    {
+      "title": "Jeep, Wrangler",
+      "year": "2023",
+      "city": "Tbilisi",
+      "mileage": "14000 km",
+      "customs": "Before Customs",
+      "price": 32500,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/jeep/wrangler/jeep-wrangler-1993340.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1993340/jeep-wrangler-837691844.webp",
+      "feed": true,
+      "posted": "Thu, 17 Dec 2026 17:42:15 +0400"
     },
     {
       "title": "Toyota, Camry",
