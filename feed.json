@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T12:06:23+00:00",
+  "checked_at": "2026-12-19T17:04:27+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -13,6 +13,19 @@
       "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986860/mercedes-benz-gle-class-gle-1350000681.webp",
       "feed": true,
       "posted": "Mon, 07 Dec 2026 14:55:07 +0400"
+    },
+    {
+      "title": "BMW, 3 Series, 328",
+      "year": "2013",
+      "city": "Tbilisi",
+      "mileage": "222000 km",
+      "customs": "Customs Passed",
+      "price": 7600,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/bmw/3-series/328/bmw-3-series-328-1994363.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1994363/bmw-3-series-205768412.webp",
+      "feed": true,
+      "posted": "Sat, 19 Dec 2026 18:26:20 +0400"
     },
     {
       "title": "Jeep, Wrangler",
