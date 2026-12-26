@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T16:24:57+00:00",
+  "checked_at": "2026-12-26T20:53:43+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -13,6 +13,19 @@
       "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986860/mercedes-benz-gle-class-gle-1350000681.webp",
       "feed": true,
       "posted": "Mon, 07 Dec 2026 14:55:07 +0400"
+    },
+    {
+      "title": "Toyota, Avalon",
+      "year": "2015",
+      "city": "Tbilisi",
+      "mileage": "151614 miles",
+      "customs": "Customs Passed",
+      "price": 8800,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/toyota/avalon/toyota-avalon-1999577.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1999577/toyota-avalon-311378339.webp",
+      "feed": true,
+      "posted": "Sat, 26 Dec 2026 22:05:05 +0400"
     },
     {
       "title": "Toyota, Camry",
