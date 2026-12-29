@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T17:47:56+00:00",
+  "checked_at": "2026-12-29T01:53:40+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -28,32 +28,6 @@
       "posted": "Sat, 26 Dec 2026 22:05:05 +0400"
     },
     {
-      "title": "Toyota, Camry",
-      "year": "2026",
-      "city": "Batumi",
-      "mileage": "1100 km",
-      "customs": "Customs Passed",
-      "price": 38900,
-      "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/toyota/camry/toyota-camry-1981005.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/11-2026/ad1981005/toyota-camry-1427758202.webp",
-      "feed": true,
-      "posted": "Tue, 08 Dec 2026 18:11:37 +0400"
-    },
-    {
-      "title": "Audi, RS series",
-      "year": "2022",
-      "city": "Tbilisi",
-      "mileage": "24450 km",
-      "customs": "Before Customs",
-      "price": 41300,
-      "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/audi/rs-series/audi-rs-series-1987538.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1987538/audi-rs-series-335115756.webp",
-      "feed": true,
-      "posted": "Tue, 08 Dec 2026 17:48:21 +0400"
-    },
-    {
       "title": "Honda, Edix",
       "year": "2007",
       "city": "Tbilisi",
@@ -65,6 +39,19 @@
       "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1986968/honda-edix-474622013.webp",
       "feed": true,
       "posted": "Mon, 07 Dec 2026 19:52:11 +0400"
+    },
+    {
+      "title": "Jeep, Compass",
+      "year": "2022",
+      "city": "Tbilisi",
+      "mileage": "43800 km",
+      "customs": "Customs Passed",
+      "price": 12500,
+      "source": "Auto.ge",
+      "url": "https://www.auto.ge/en/auto/jeep/compass/jeep-compass-1633476.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/08-2026/ad1633476/jeep-compass-676042497.webp",
+      "feed": true,
+      "posted": "Mon, 30 Nov 2026 17:57:06 +0400"
     }
   ]
 }
