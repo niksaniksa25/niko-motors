@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T17:24:06+00:00",
+  "checked_at": "2027-01-01T23:36:53+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -41,17 +41,17 @@
       "posted": "Mon, 07 Dec 2026 19:52:11 +0400"
     },
     {
-      "title": "Porsche, Macan",
-      "year": "2020",
-      "city": "Tetri Tskaro",
-      "mileage": "32800 km",
+      "title": "Mercedes-Benz, E CLASS, E 320",
+      "year": "2002",
+      "city": "Akhalkalaki",
+      "mileage": "195000 km",
       "customs": "Customs Passed",
-      "price": 41900,
+      "price": 6500,
       "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/porsche/macan/porsche-macan-1687477.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/10-2026/ad1687477/porsche-macan-227395157.webp",
+      "url": "https://www.auto.ge/en/auto/mercedes-benz/e-class/e-320c/mercedes-benz-e-class-e-320-2018787.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/01-2027/ad2018787/mercedes-benz-e-class-e-1677720986.webp",
       "feed": true,
-      "posted": "Sat, 19 Dec 2026 13:40:13 +0400"
+      "posted": "Sat, 02 Jan 2027 03:04:04 +0400"
     }
   ]
 }
