@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T18:45:12+00:00",
+  "checked_at": "2027-01-01T00:34:26+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -41,17 +41,17 @@
       "posted": "Mon, 07 Dec 2026 19:52:11 +0400"
     },
     {
-      "title": "BMW, 3 Series, 328",
-      "year": "2013",
+      "title": "Hyundai, Elantra",
+      "year": "2014",
       "city": "Tbilisi",
-      "mileage": "222000 km",
+      "mileage": "58000 miles",
       "customs": "Customs Passed",
-      "price": 7500,
+      "price": 7000,
       "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/bmw/3-series/328/bmw-3-series-328-1999495.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2026/ad1999495/bmw-3-series-1995430530.webp",
+      "url": "https://www.auto.ge/en/auto/hyundai/elantra/hyundai-elantra-1386977.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2025/ad1386977/hyundai-elantra-2103136970.webp",
       "feed": true,
-      "posted": "Sat, 26 Dec 2026 20:37:48 +0400"
+      "posted": "Fri, 19 Dec 2025 21:56:58 +0400"
     }
   ]
 }
