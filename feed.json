@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T08:18:34+00:00",
+  "checked_at": "2027-01-01T17:24:06+00:00",
   "listings": [
     {
       "title": "Mercedes-Benz, GLE-CLASS, GLE 450",
@@ -41,17 +41,17 @@
       "posted": "Mon, 07 Dec 2026 19:52:11 +0400"
     },
     {
-      "title": "Hyundai, Elantra",
-      "year": "2014",
-      "city": "Tbilisi",
-      "mileage": "58000 miles",
+      "title": "Porsche, Macan",
+      "year": "2020",
+      "city": "Tetri Tskaro",
+      "mileage": "32800 km",
       "customs": "Customs Passed",
-      "price": 7000,
+      "price": 41900,
       "source": "Auto.ge",
-      "url": "https://www.auto.ge/en/auto/hyundai/elantra/hyundai-elantra-1386977.html",
-      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/12-2025/ad1386977/hyundai-elantra-2103136970.webp",
+      "url": "https://www.auto.ge/en/auto/porsche/macan/porsche-macan-1687477.html",
+      "image": "https://fra1.digitaloceanspaces.com/www.auto.ge-65438c79a5d95/listings/10-2026/ad1687477/porsche-macan-227395157.webp",
       "feed": true,
-      "posted": "Fri, 19 Dec 2025 21:56:58 +0400"
+      "posted": "Sat, 19 Dec 2026 13:40:13 +0400"
     }
   ]
 }
